@@ -19,7 +19,7 @@ Looking for a **Summer 2027 internship** in digital design, RTL, FPGA or ASIC.
 
 ## In Progress
 
-Building a parameterized ALU with a reference-model testbench. Next up: a UART transmitter and receiver.
+Building a vending machine finite state machine in Verilog. Next up: a UART transmitter and receiver.
 
 ## Contact
 
