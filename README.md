@@ -2,7 +2,7 @@
 
 Electrical engineering student at the **University of Florida** (BSEE, May 2029) focused on **digital hardware design**: RTL in Verilog, verification with self-checking testbenches, and embedded prototyping.
 
-Looking for a **Summer 2027 internship**
+Looking for a **Summer 2027 internship**.
 
 ## Projects
 
