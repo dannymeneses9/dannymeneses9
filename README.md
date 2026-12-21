@@ -8,7 +8,7 @@ Looking for a **Summer 2027 internship**.
 
 | Project | Description | Tools |
 |---|---|---|
-| [Verilog projects](https://github.com/dannymeneses9/verilog-projects) | Digital design blocks (debouncer, parameterized ALU, vending machine FSM), each with a self-checking testbench and a Makefile flow | Verilog, Icarus Verilog, GTKWave |
+| [Verilog projects](https://github.com/dannymeneses9/verilog-projects) | Digital design blocks, each with a self-checking testbench and a Makefile flow: button debouncer, parameterized ALU (exhaustively tested against a reference model), vending machine FSM, and a UART transmitter and receiver (115200 baud, mid-bit sampling, loopback test over all 256 bytes) | Verilog, Icarus Verilog, GTKWave |
 
 ## Skills
 
@@ -19,7 +19,7 @@ Looking for a **Summer 2027 internship**.
 
 ## In Progress
 
-Next up: a UART transmitter and receiver in Verilog.
+Next up: running my UART on a Basys 3 FPGA board as an echo test with a PC terminal.
 
 ## Contact
 
