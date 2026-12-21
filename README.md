@@ -2,7 +2,7 @@
 
 Electrical engineering student at the **University of Florida** (BSEE, May 2029) focused on **digital hardware design**: RTL in Verilog, verification with self-checking testbenches, and embedded prototyping.
 
-Looking for a **Summer 2027 internship**.
+Looking for a **Summer 2027 internship**. More about me and my projects on my website: **[dannymeneses9.github.io](https://dannymeneses9.github.io)**
 
 ## Projects
 
@@ -23,4 +23,4 @@ Next up: running my UART on a Basys 3 FPGA board as an echo test with a PC termi
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/menesesdaniel1) · menesesdaniel@ufl.edu
+[Website](https://dannymeneses9.github.io) · [LinkedIn](https://www.linkedin.com/in/menesesdaniel1) · menesesdaniel@ufl.edu
