@@ -22,6 +22,10 @@ Looking for a **Summer 2027 internship**. More about me and my projects on my we
 
 My UART now runs on a Basys 3 FPGA board as an echo test with a PC terminal ([demo](https://github.com/dannymeneses9/verilog-projects/tree/main/uart#running-on-the-basys-3)).
 
+## In Progress
+
+Building a [market data parser](https://github.com/dannymeneses9/market-data-parser) in Verilog that decodes Nasdaq TotalView-ITCH 5.0 messages into fields like side, shares, stock and price, to run on a Basys 3. The message framer is done and tested. Next up: the field extractor.
+
 ## Contact
 
 [Website](https://dannymeneses9.github.io) · [LinkedIn](https://www.linkedin.com/in/menesesdaniel1) · menesesdaniel@ufl.edu
