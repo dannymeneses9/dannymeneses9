@@ -8,7 +8,13 @@ Looking for a **Summer 2027 internship**. More about me and my projects on my we
 
 | Project | Description | Tools |
 |---|---|---|
-| [Verilog projects](https://github.com/dannymeneses9/verilog-projects) | Digital design blocks, each with a self-checking testbench and a Makefile flow: button debouncer, parameterized ALU (exhaustively tested against a reference model), vending machine FSM, and a UART transmitter and receiver (115200 baud, mid-bit sampling, loopback test over all 256 bytes, running on a Basys 3) | Verilog, Vivado, Icarus Verilog, GTKWave |
+| [Market data parser](https://github.com/dannymeneses9/market-data-parser) (in progress) | Decodes Nasdaq TotalView-ITCH 5.0 messages into fields like side, shares, stock and price. Message framer done and tested, field extractor next | Verilog, Icarus Verilog, GTKWave |
+| [UART](https://github.com/dannymeneses9/verilog-projects/tree/main/uart) | Transmitter and receiver at 115200 baud with mid-bit sampling, a loopback test over all 256 bytes, and an echo test running on a Basys 3 | Verilog, Vivado, Icarus Verilog, GTKWave |
+| [Vending machine FSM](https://github.com/dannymeneses9/verilog-projects/tree/main/vending-machine) | Moore state machine with a rising-edge detector, so each coin counts once | Verilog, Icarus Verilog, GTKWave |
+| [ALU](https://github.com/dannymeneses9/verilog-projects/tree/main/alu) | Parameterized ALU with carry, overflow, zero and negative flags, exhaustively tested against a reference model | Verilog, Icarus Verilog, GTKWave |
+| [Button debouncer](https://github.com/dannymeneses9/verilog-projects/tree/main/debouncer) | 2-flip-flop synchronizer and counter-based filter that turn a bouncing button into one clean signal | Verilog, Icarus Verilog, GTKWave |
+
+Each design has a self-checking testbench and a Makefile flow. All except the parser are in my [Verilog projects](https://github.com/dannymeneses9/verilog-projects) repo.
 
 ## Skills
 
@@ -21,10 +27,6 @@ Looking for a **Summer 2027 internship**. More about me and my projects on my we
 ## Latest
 
 My UART now runs on a Basys 3 FPGA board as an echo test with a PC terminal ([demo](https://github.com/dannymeneses9/verilog-projects/tree/main/uart#running-on-the-basys-3)).
-
-## In Progress
-
-Building a [market data parser](https://github.com/dannymeneses9/market-data-parser) in Verilog that decodes Nasdaq TotalView-ITCH 5.0 messages into fields like side, shares, stock and price, to run on a Basys 3. The message framer is done and tested. Next up: the field extractor.
 
 ## Contact
 
