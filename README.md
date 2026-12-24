@@ -8,7 +8,7 @@ Looking for a **Summer 2027 internship**. More about me and my projects on my we
 
 | Project | Description | Tools |
 |---|---|---|
-| [Market data parser](https://github.com/dannymeneses9/market-data-parser) (in progress) | Decodes Nasdaq TotalView-ITCH 5.0 messages into fields like side, shares, stock and price. Message framer done and tested, field extractor next | Verilog, Icarus Verilog, GTKWave |
+| [Market data parser](https://github.com/dannymeneses9/market-data-parser) (in progress) | Decodes Nasdaq TotalView-ITCH 5.0 messages into fields like side, shares, stock and price. Message framing and field extraction done and tested, Basys 3 display next | Verilog, Icarus Verilog, GTKWave |
 | [UART](https://github.com/dannymeneses9/verilog-projects/tree/main/uart) | Transmitter and receiver at 115200 baud with mid-bit sampling, a loopback test over all 256 bytes, and an echo test running on a Basys 3 | Verilog, Vivado, Icarus Verilog, GTKWave |
 | [Vending machine FSM](https://github.com/dannymeneses9/verilog-projects/tree/main/vending-machine) | Moore state machine with a rising-edge detector, so each coin counts once | Verilog, Icarus Verilog, GTKWave |
 | [ALU](https://github.com/dannymeneses9/verilog-projects/tree/main/alu) | Parameterized ALU with carry, overflow, zero and negative flags, exhaustively tested against a reference model | Verilog, Icarus Verilog, GTKWave |
